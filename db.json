@@ -1,0 +1,97 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "date": "2026-01-05",
+      "amount": 45000,
+      "category": "Booking",
+      "type": "INCOME",
+      "propertyId": "earthy-escape",
+      "description": "Weekend luxury stay - Suite 1 & 2"
+    },
+    {
+      "id": "2",
+      "date": "2026-01-07",
+      "amount": 8500,
+      "category": "Maintenance",
+      "type": "EXPENSE",
+      "propertyId": "earthy-escape",
+      "description": "Garden landscaping"
+    },
+    {
+      "id": "3",
+      "date": "2026-01-10",
+      "amount": 65000,
+      "category": "Event",
+      "type": "INCOME",
+      "propertyId": "millennium-farm",
+      "description": "Corporate retreat booking"
+    },
+    {
+      "id": "4",
+      "date": "2026-01-12",
+      "amount": 12000,
+      "category": "Utilities",
+      "type": "EXPENSE",
+      "propertyId": "millennium-farm",
+      "description": "Solar grid maintenance"
+    },
+    {
+      "id": "415f0b81-5aa6-4389-968a-1d4a0d66cabd",
+      "date": "2026-01-21T10:11:15.708Z",
+      "amount": 10233,
+      "category": "General",
+      "type": "INCOME",
+      "propertyId": "earthy-escape",
+      "description": "test"
+    },
+    {
+      "id": "c032324e-26f0-486f-8c3a-00bd84e54d49",
+      "date": "2026-01-21T10:14:14.590Z",
+      "amount": 34567,
+      "category": "General",
+      "type": "EXPENSE",
+      "propertyId": "earthy-escape",
+      "description": "test"
+    },
+    {
+      "id": "9fd5ad41-aa2f-4541-b381-4b552575dad5",
+      "date": "2026-01-21T10:23:41.305Z",
+      "amount": 2333,
+      "category": "General",
+      "type": "EXPENSE",
+      "propertyId": "earthy-escape",
+      "description": "grocery"
+    },
+    {
+      "id": "fc350f40-affb-4348-8001-165182159de4",
+      "date": "2026-01-21T10:28:09.374Z",
+      "amount": 2333,
+      "category": "General",
+      "type": "EXPENSE",
+      "propertyId": "earthy-escape",
+      "description": "test"
+    },
+    {
+      "id": "67215af8-fbad-4764-aa85-d9759ada64c8",
+      "date": "2026-01-21T10:42:32.057Z",
+      "amount": 366,
+      "category": "General",
+      "type": "INCOME",
+      "propertyId": "earthy-escape",
+      "description": "test"
+    }
+  ],
+  "properties": [
+    {
+      "id": "earthy-escape",
+      "name": "Earthy Escape",
+      "location": "North Hills"
+    },
+    {
+      "id": "millennium-farm",
+      "name": "Millennium Farm House",
+      "location": "West Valley"
+    }
+  ]
+}
